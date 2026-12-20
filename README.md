@@ -1,5 +1,7 @@
 # SubnetLab: IP Planning Toolkit
 
+[![CI](https://github.com/wfazli52/ipam-subnet-tool/actions/workflows/ci.yml/badge.svg)](https://github.com/wfazli52/ipam-subnet-tool/actions/workflows/ci.yml)
+
 A fast, fully client-side toolkit for IPv4/IPv6 subnetting, VLSM design, route summarization and lightweight IP address management (IPAM), plus a CCNA-style subnetting practice quiz.
 
 Built with **React + TypeScript + Vite + Tailwind CSS**. All the IP math lives in a pure, framework-free TypeScript module covered by **202 Vitest unit tests (~99% line coverage)**. No backend: it runs entirely in the browser and deploys free on Vercel.
