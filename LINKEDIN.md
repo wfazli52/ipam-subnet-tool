@@ -4,7 +4,7 @@
 
 **Project name:** SubnetLab: IP Planning & Subnetting Toolkit
 
-**Project URL:** _your Vercel URL_ (add the GitHub repo link in the description or as media)
+**Project URL:** https://ipam-subnet-tool.vercel.app (add the GitHub repo link in the description or as media)
 
 **Skills to tag:** Subnetting · IP Addressing · IPv6 · VLSM · Route Summarization · IP Address Management (IPAM) · TypeScript · React.js · Unit Testing
 
@@ -27,7 +27,7 @@
 > ✅ Mini-IPAM for sites, VLANs, subnets and IPs
 > ✅ Practice quiz with worked explanations
 >
-> Under the hood, the IP math is a pure TypeScript library backed by 202 unit tests. Try it: _your Vercel URL_
+> Under the hood, the IP math is a pure TypeScript library backed by 202 unit tests. Try it: https://ipam-subnet-tool.vercel.app
 >
 > #CCNA #Networking #Subnetting #IPv6 #DataCenter #TypeScript
 

@@ -6,7 +6,7 @@ A fast, fully client-side toolkit for IPv4/IPv6 subnetting, VLSM design, route s
 
 Built with **React + TypeScript + Vite + Tailwind CSS**. All the IP math lives in a pure, framework-free TypeScript module covered by **202 Vitest unit tests (~99% line coverage)**. No backend: it runs entirely in the browser and deploys free on Vercel.
 
-**Live demo:** _add your Vercel URL here after deploying_
+**Live demo:** [ipam-subnet-tool.vercel.app](https://ipam-subnet-tool.vercel.app)
 
 ![Subnet calculator](docs/screenshots/calculator.jpg)
 
